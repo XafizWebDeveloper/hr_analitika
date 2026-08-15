@@ -1,0 +1,16 @@
+# Confidential files (Excel, Word, PDF)
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+read_excel.mjs
+
+# Node / Build artifacts
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.idea
+.vscode
